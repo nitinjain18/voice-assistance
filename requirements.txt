@@ -1,0 +1,8 @@
+speechrecognition
+pyttsx3
+pyaudio; platform_system == "Windows"
+pyaudio; platform_system == "Linux"
+pyaudio; platform_system == "Darwin"
+python-dotenv
+requests
+dateparser
